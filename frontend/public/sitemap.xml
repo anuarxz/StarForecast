@@ -51,6 +51,66 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://star4cast.es/blog/inventario-de-productos-perecederos</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://star4cast.es/og/blog/inventario-de-productos-perecederos-cover.webp</image:loc>
+      <image:title>Gestión de inventario de productos perecederos: vender antes de que caduque</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://star4cast.es/blog/prevision-de-demanda-en-distribucion-mayorista</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://star4cast.es/og/blog/prevision-de-demanda-en-distribucion-mayorista-cover.webp</image:loc>
+      <image:title>Previsión de demanda en distribución mayorista: pedidos grandes, márgenes finos</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://star4cast.es/blog/prevision-de-demanda-en-retail</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://star4cast.es/og/blog/prevision-de-demanda-en-retail-cover.webp</image:loc>
+      <image:title>Previsión de demanda en retail: cada tienda es un mundo</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://star4cast.es/blog/efecto-latigo-bullwhip-en-la-cadena-de-suministro</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://star4cast.es/og/blog/efecto-latigo-bullwhip-en-la-cadena-de-suministro-cover.webp</image:loc>
+      <image:title>El efecto látigo: por qué un pequeño cambio en ventas revienta tu almacén</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://star4cast.es/blog/gestion-de-inventario-multialmacen</loc>
+    <lastmod>2026-11-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://star4cast.es/og/blog/gestion-de-inventario-multialmacen-cover.webp</image:loc>
+      <image:title>Gestión de inventario multialmacén: el stock correcto en el sitio correcto</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://star4cast.es/blog/prevision-de-demanda-de-productos-nuevos</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://star4cast.es/og/blog/prevision-de-demanda-de-productos-nuevos-cover.webp</image:loc>
+      <image:title>Cómo prever la demanda de un producto nuevo (sin histórico)</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://star4cast.es/blog/automatizar-la-reposicion-de-stock</loc>
     <lastmod>2026-10-23</lastmod>
     <changefreq>yearly</changefreq>

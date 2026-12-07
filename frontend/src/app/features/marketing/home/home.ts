@@ -3,6 +3,7 @@ import { RouterLink } from '@angular/router';
 
 import { SeoService, SITE_LOGO, SITE_NAME, SITE_URL } from '../../../core/services/seo.service';
 import { Reveal } from '../../../shared/directives/reveal';
+import { publishedPosts } from '../blog/blog-data';
 
 @Component({
   selector: 'app-home',
@@ -12,6 +13,9 @@ import { Reveal } from '../../../shared/directives/reveal';
 })
 export class Home {
   private readonly seo = inject(SeoService);
+
+  /** Tres últimos artículos publicados (se recalcula en cada build). */
+  readonly latestPosts = publishedPosts().slice(0, 3);
 
   constructor() {
     this.seo.update({
