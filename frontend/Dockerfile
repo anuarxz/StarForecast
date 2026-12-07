@@ -10,7 +10,12 @@ RUN npm ci
 
 # Compila la aplicación en modo producción.
 COPY . .
-RUN npm run build -- --configuration production
+# Cache-busting de la publicación programada: el build filtra los posts por fecha,
+# así que hay que RE-CONSTRUIR para revelar los que ya han llegado. Sin esto, si no
+# hay cambios en git Docker reutiliza la capa cacheada y el post nunca aparece.
+# Un BUILD_ID distinto (lo pasa el cron / make) invalida solo esta capa.
+ARG BUILD_ID=dev
+RUN echo "BUILD_ID=${BUILD_ID}" && npm run build -- --configuration production
 
 # ---------- Etapa de runtime (nginx) ----------
 FROM nginx:1.27-alpine AS runtime

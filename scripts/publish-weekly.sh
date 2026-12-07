@@ -35,7 +35,7 @@ cd "${REPO_ROOT}"
 # 2) Reconstruir SOLO el frontend. El build ejecuta prebuild (sitemap) + prerender,
 #    que recalculan qué posts están publicados según la fecha de hoy.
 log "Reconstruyendo imagen del frontend ($(date +%Y-%m-%d))..."
-docker compose -f "${COMPOSE_FILE}" build frontend
+BUILD_ID="$(date +%Y%m%d%H%M%S)" docker compose -f "${COMPOSE_FILE}" build frontend
 
 # 3) Recrear el contenedor del frontend con la nueva imagen, sin tocar backend/db.
 log "Recreando contenedor del frontend..."
